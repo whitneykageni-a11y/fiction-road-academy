@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drivers</title>
+    <link rel="stylesheet" href="drivers.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="img/logo.png" alt="Fiction Road Academy Logo" class="logo">
+            <h1>Fiction Road Academy</h1>
+        </div>
+        <nav>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="payments.html">Payments</a>
+            </div>
+        </nav>
+    </header>
+    <label for="courseFilter">Filter for Courses</label>
+    <select id="courseFilter">
+    <option value="all">All Courses</option>
+    <option value="beginner">Beginner Driving</option>
+    <option value="highway">Highway Driving</option>
+    <option value="refresher">Refresher Course</option>
+</select>
+    <label for="locationFilter">Filter by Location</label>
+    <select id="locationFilter">
+    <option value="all">All Locations</option>
+    <option value="nairobi-cbd">Nairobi CBD</option>
+    <option value="westlands">Westlands</option>
+    <option value="kasarani">Kasarani</option>
+    <option value="thika-road">Thika Road</option>
+</select>
+    <label for="vehicleTypeFilter">Filter by Vehicle Type</label>
+    <select id="vehicleTypeFilter">
+    <option value="all">All Vehicle Types</option>
+    <option value="automatic">Automatic</option>
+    <option value="manual">Manual</option>
+</select>
+
+    <h1 class="driver">Driver Information</h1>
+    <div class="driver-container">
+        <section class="driver-card" data-course="beginner" data-location="nairobi-cbd" data-vehicle="automatic">
+            <div class="avatar">JD</div>
+            <h2>John Doe</h2>
+
+
+            <p class="course"><strong>Course:</strong> Beginner Driving</p>
+
+
+            <p class="fee"><strong>Fee:</strong> KES 3,000</p>
+
+
+            <p><strong>Location:</strong> Nairobi CBD</p>
+
+
+            <p><strong>Time:</strong> 8:00 AM</p>
+
+
+            <p><strong>Vehicle Type:</strong> Automatic</p>
+
+
+            <p class="slot"><strong>Available Slots:</strong> 5</p>
+            <button type="button" class="bookingBtn" data-driver="doe">Book Now</button>
+            <p class="status"></p>
+        </section>
+
+
+        <section class="driver-card" data-course="highway" data-location="westlands" data-vehicle="manual">
+            <div class="avatar">JS</div>
+            <h2>Jane Smith</h2>
+            <p class="course"><strong>Course:</strong> Highway Driving</p>
+            <p class="fee"><strong>Fee:</strong> KES 4,500</p>
+            <p><strong>Location:</strong> Westlands</p>
+            <p><strong>Time:</strong> 10:00 AM</p>
+            <p><strong>Vehicle Type:</strong> Manual</p>
+            <p class="slot"><strong>Available Slots:</strong> 5</p>
+            <button type="button" class="bookingBtn" data-driver="smith">Book Now</button>
+            <p class="status"></p>
+        </section>
+
+
+        <section class="driver-card" data-course="refresher" data-location="kasarani" data-vehicle="automatic">
+            <div class="avatar">PM</div>
+            <h2>Peter Mwangi</h2>
+            <p class="course"><strong>Course:</strong> Refresher Course</p>
+            <p class="fee"><strong>Fee:</strong> KES 3,500</p>
+            <p><strong>Location:</strong> Kasarani</p>
+            <p><strong>Time:</strong> 1:00 PM</p>
+            <p><strong>Vehicle Type:</strong> Automatic</p>
+            <p class="slot"><strong>Available Slots:</strong> 5</p>
+            <button type="button" class="bookingBtn" data-driver="mwangi">Book Now</button>
+            <p class="status"></p>
+        </section>
+
+
+        <section class="driver-card" data-course="beginner" data-location="thika-road" data-vehicle="manual">
+            <div class="avatar">MW</div>
+            <h2>Mary Wanjiku</h2>
+            <p class="course"><strong>Course:</strong> Beginner Driving</p>
+            <p class="fee"><strong>Fee:</strong> KES 3,000</p>
+            <p><strong>Location:</strong> Thika Road</p>
+            <p><strong>Time:</strong> 3:00 PM</p>
+            <p><strong>Vehicle Type:</strong> Manual</p>
+            <p class="slot"><strong>Available Slots:</strong> 5</p>
+            <button type="button" class="bookingBtn" data-driver="wanjiku">Book Now</button>
+            <p class="status"></p>
+        </section>
+
+
+        <section class="driver-card" data-course="highway" data-location="nairobi-cbd" data-vehicle="automatic">
+            <div class="avatar">DO</div>
+            <h2>David Otieno</h2>
+            <p class="course"><strong>Course:</strong> Highway Driving</p>
+            <p class="fee"><strong>Fee:</strong> KES 4,500</p>
+            <p><strong>Location:</strong> Nairobi CBD</p>
+            <p><strong>Time:</strong> 5:00 PM</p>
+            <p><strong>Vehicle Type:</strong> Automatic</p>
+            <p class="slot"><strong>Available Slots:</strong> 5</p>
+            <button type="button" class="bookingBtn" data-driver="otieno">Book Now</button>
+            <p class="status"></p>
+        </section>
+    </div>
+    <script src="drivers.js"></script>
+    <p id="noResults" class="hidden">
+        No Results Found!
+    </p>
+    <footer>
+        <p>
+            🏢Fiction Road Academy Phone: +254 XXX XXX XXX Email: info@fictionroadacademy.com Home | Courses | Contact © 2026 Fiction Road Academy
+        </p>
+    </footer>
+
+
+</body>
+
+</html>

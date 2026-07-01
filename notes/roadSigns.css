@@ -1,0 +1,17 @@
+body {
+    padding: 20px 40px;
+    font-family: Arial, sans-serif;
+}
+
+img {
+    width: 100px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.road-sign {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payments</title>
+    <link rel="stylesheet" href="payments.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="img/logo.png" alt="Fiction Road Academy Logo" class="logo">
+            <h1>Fiction Road Academy</h1>
+        </div>
+        <nav>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="drivers.html">Driving Details</a>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <h1>Payment Information</h1>
+        <div class="payment-card" id="bookingCard">
+            <p><span id="userCourse"></span></p>
+            <p>Instructor:<span id="userInstructor"></span></p>
+            <p><span id="userAmount"></span></p>
+            <p>Status:<span id="userStatus"></span></p>
+        </div>
+        <div class="payment-card" id="payButtons">
+            <div id="mpesa">
+                <h3>📱 M-Pesa</h3>
+                <ul>
+                    <li>PayBill Number:458 456</li>
+                    <li>Account Number:3456782671</li>
+                    <li>Account Name:Fiction Road Academy</li>
+                </ul>
+            </div>
+            <div id="paypal">
+                <h3>🌐 PayPal</h3>
+                <p>Secure online payment.</p>
+                <button id="paypalBtn" type="button">Pay with PayPal</button>
+            </div>
+        </div>
+        <div class="payment-card" id="deadline">
+            <h2>Payment Deadline</h2>
+            <p>Please complete payment within 48 hours of booking.</p>
+        </div>
+        <div class="payment-card" id="help">
+            <h2>Need Help?</h2>
+            <p>Contact us through any of the following:</p>
+            <ul>
+                <li>📞 Phone: +254 XXX XXX XXX</li>
+                <li>📧 Email: info@fictionroadacademy.com</li>
+                <li>📍 Location: Nairobi, Kenya</li>
+                <li>WhatsApp:+254 xxx xxx xxx</li>
+            </ul>
+        </div>
+        <div class="payment-card" id="faq">
+            <h2>FAQS</h2>
+            <div class="question-card">
+                <h3>Can I reschedule my lesson?</h3>
+                <p>Yes. You can reschedule your lesson up to 24 hours before your scheduled session, subject to instructor availability.</p>
+            </div>
+            <div class="question-card">
+                <h3>Can I cancel my booking?</h3>
+                <p>Yes. Bookings may be cancelled before the lesson date. If you have already made a payment, please contact our support team for assistance with your cancellation.</p>
+            </div>
+            <div class="question-card">
+                <h3>Do you accept cash payments?</h3>
+                <p>Yes. We accept Cash, M-Pesa, and PayPal. Cash payments should be made at our office before your lesson begins.</p>
+            </div>
+            <div class="question-card">
+                <h3>What should I do if my payment fails?</h3>
+                <p>If your payment fails, please try again after a few minutes. If the problem continues, contact our support team and we will help you complete your booking.</p>
+            </div>
+            <div class="question-card">
+                <h3>When is my booking confirmed?</h3>
+                <p>Your booking is confirmed once your payment has been successfully received and you receive a confirmation notification.</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>
+            🏢Fiction Road Academy Phone: +254 XXX XXX XXX Email: info@fictionroadacademy.com Home | Courses | Contact © 2026 Fiction Road Academy
+        </p>
+    </footer>
+
+
+    <script src="payments.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+body {
+    background-image: url("img/road.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+#login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* full screen */
+}
+
+.login-card {
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #9db7e5;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #f7b733;
+    box-shadow: 0 0 5px rgba(247, 183, 51, 0.4);
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563EB;
+    color: white;
+    cursor: pointer;
+}
+
+#preview {
+    border-radius: 50%;
+    border: 2px solid #f7b733;
+    margin-top: 10px;
+    width: 120px;
+    display: none;
+}
+
+input.weak {
+    border: 2px solid red;
+}
+
+input.medium {
+    border: 2px solid orange;
+}
+
+input.strong {
+    border: 2px solid green;
+}
+
+.error {
+    border: 2px solid red;
+}
