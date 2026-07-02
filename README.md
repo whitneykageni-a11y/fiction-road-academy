@@ -1,6 +1,10 @@
 # Fiction Road Academy
+A responsive driving school booking website where students can register, book instructors, track learning progress, and view payment information. Built with HTML, CSS, and JavaScript.
 
-A responsive driving school booking website built with HTML, CSS, and JavaScript.
+## 🌐 Live Demo
+
+
+[View Fiction Road Academy](https://whitneykageni-a11y.github.io/fiction-road-academy/)
 
 ## Features
 
@@ -19,9 +23,6 @@ A responsive driving school booking website built with HTML, CSS, and JavaScript
 - JavaScript
 - LocalStorage
 
-## Live Demo
-
-Coming soon
 
 ## Future Improvements
 
@@ -30,9 +31,23 @@ Coming soon
 - Authentication
 - Online payments
 - Lesson scheduling
+## Screenshots
+
+### Home Page
+![Home](img/home-screenshot.png)
+
+### Dashboard
+![Dashboard](img/dashboard-screenshot.png)
+
+### Drivers
+![Drivers](img/drivers-screenshot.png)
+
+### Payments
+![Payments](img/payments-screenshot.png)
+
 
 ## Author
 
 Whitney Kageni
 
-GitHub: https://github.com/whitneykageni-a11y
+GitHub: [@whitneykageni-a11y](https://github.com/whitneykageni-a11y)
