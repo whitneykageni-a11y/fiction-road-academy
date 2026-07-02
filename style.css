@@ -1,11 +1,7 @@
 body {
     background-color: #F4F7FB;
     font-family: Arial, sans-serif;
-    margin-left: 40px;
-}
-
-#heroSection {
-    height: 50px;
+    margin-left: 0px;
 }
 
 .logo img {
@@ -22,7 +18,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 80px 60px;
+    padding: 40px 20px;
     gap: 40px;
     background-color: white;
 }
@@ -112,8 +108,7 @@ body {
 #credibilities {
     text-align: center;
     background-color: white;
-    margin-left: 90px;
-    margin-right: 90px;
+    margin: 20px auto;
 }
 
 #credibilities ul {
@@ -165,6 +160,12 @@ section:nth-child(even) {
     background: #f5f7fb;
 }
 
+@media(max-width:768px) {
+    section {
+        padding: 35px 15px;
+    }
+}
+
 header {
     color: white;
     height: 50px;
@@ -181,11 +182,19 @@ header {
 .brand {
     display: flex;
     align-items: center;
-    gap: 80px;
+    gap: 20px;
 }
 
 .logo {
     width: 80px;
     height: auto;
     border-radius: 50%;
+}
+
+@media (max-width:768px) {
+    .brand {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
 }

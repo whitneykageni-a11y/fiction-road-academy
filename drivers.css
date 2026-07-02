@@ -7,6 +7,8 @@
 body {
     background: #f4f6f9;
     padding: 40px;
+    margin: 0;
+    font-family: Arial, sans-serif;
 }
 
 .driver {
@@ -18,12 +20,16 @@ body {
 label {
     font-weight: bold;
     margin-right: 8px;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
 }
 
 select {
+    width: 100%;
+    max-width: 350px;
     padding: 10px;
-    margin-right: 20px;
-    margin-bottom: 30px;
+    margin-bottom: 15px;
     border: 1px solid #ccc;
     border-radius: 6px;
     cursor: pointer;
@@ -38,7 +44,8 @@ select {
 
 .driver-card {
     background: white;
-    width: 320px;
+    width: 100%;
+    max-width: 320px;
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, .1);
@@ -108,22 +115,23 @@ footer {
 
 header {
     color: white;
-    height: 100px;
-    text-align: center;
-    font-family: 'Allura', cursive;
-    font-size: 2rem;
+    background: #1F1F1F;
+    padding: 20px;
     display: flex;
-    align-items: center;
-    padding: 15px 30px;
-    background-color: #1F1F1F;
+    font-family: 'Allura', cursive;
+    text-align: center;
+    font-size: 2rem;
     justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
     margin-bottom: 20px;
 }
 
 .logo-container {
     display: flex;
     align-items: center;
-    gap: 80px;
+    gap: 15px;
     color: white;
 }
 
@@ -135,5 +143,38 @@ header {
 
 nav {
     display: flex;
+}
+
+.nav-links {
+    display: flex;
     gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+}
+
+@media (max-width:768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .logo-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .nav-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+    body {
+        padding: 15px;
+    }
+    .driver-card {
+        max-width: 100%;
+    }
+    select {
+        max-width: 100%;
+    }
 }

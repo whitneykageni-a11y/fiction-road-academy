@@ -1,7 +1,8 @@
 body {
     background: #f4f7fb;
     color: #333;
-    padding: 40px;
+    padding: 20px;
+    margin: 0;
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -12,6 +13,7 @@ body {
     border-radius: 14px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
     border: 1px solid #e5e7eb;
+    overflow-wrap: break-word;
 }
 
 #payButtons {
@@ -77,11 +79,11 @@ li {
 }
 
 .container {
-    width: 95%;
-    max-width: 1500px;
+    width: 100%;
+    max-width: 1400px;
     margin: auto;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: 25px;
 }
 
@@ -100,22 +102,22 @@ footer {
 
 header {
     color: white;
-    height: 100px;
-    text-align: center;
+    background: #1F1F1F;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
     font-family: 'Allura', cursive;
     font-size: 2rem;
-    display: flex;
-    align-items: center;
-    padding: 15px 30px;
-    background-color: #1F1F1F;
-    justify-content: space-between;
-    margin-bottom: 20px;
 }
 
 .logo-container {
     display: flex;
     align-items: center;
-    gap: 80px;
+    gap: 15px;
     color: white;
 }
 
@@ -127,5 +129,40 @@ header {
 
 nav {
     display: flex;
+}
+
+.nav-links {
+    display: flex;
     gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+}
+
+@media (max-width:768px) {
+    body {
+        padding: 15px;
+    }
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .logo-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .container {
+        grid-template-columns: 1fr;
+    }
+    #mpesa,
+    #paypal {
+        min-width: 100%;
+    }
 }

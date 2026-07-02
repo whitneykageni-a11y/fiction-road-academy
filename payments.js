@@ -1,11 +1,21 @@
-const course =
+const coursePhrase =
     localStorage.getItem("course");
 const instructor =
     localStorage.getItem("instructor");
-const amount =
+const amountPhrase =
     localStorage.getItem("amount");
 const status =
     localStorage.getItem("status");
+let course = "";
+let amount = "";
+
+if (coursePhrase) {
+    course = coursePhrase.split("Course:")[1].trim();
+}
+
+if (amountPhrase) {
+    amount = amountPhrase.split("Fee:")[1].trim();
+}
 
 document.getElementById("userCourse").textContent =
     course;
